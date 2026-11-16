@@ -118,21 +118,82 @@ Sentry DPIA implements the [Beautiful UI](https://www.beautifului.dev/) design s
 
 ## How It Works
 
-```text
-                  ┌────────────────────────────────────────────────────────┐
-                  │                      Sentry DPIA                       │
-                  └────────────────────────────────────────────────────────┘
-          1. Ingest                     2. Synthesize                  3. Govern
-  ┌─────────────────────────┐     ┌───────────────────────┐    ┌────────────────────────┐
-  │ • Live website crawl    │     │ • Evidence-grounded   │    │ • Interactive 5×5 risk │
-  │ • Local intranet IP     │  →  │   AI questionnaire    │ →  │   matrix & mitigations │
-  │ • Document upload (PDF, │     │ • 93 ISO/GDPR controls│    │ • Sub-processor catalog│
-  │   DOCX, Markdown, etc.) │     │ • Legal ground mapping│    │ • Multi-role sign-offs │
-  │ • Public REST API       │     │ • Reasoning traces    │    │ • PDF / Excel exports  │
-  └─────────────────────────┘     └───────────────────────┘    └────────────────────────┘
-                │                                                          │
-                └──────────────── Webhook / Slack / Jira ──────────────────┘
-```
+<div align="center">
+
+ **SENTRY DPIA**
+
+**AI-Powered Privacy Impact Assessment Platform**
+
+</div>
+
+<table width="100%" cellpadding="12" cellspacing="8">
+<tr>
+<td width="33.33%" valign="top" bgcolor="#EFF6FF">
+
+**<div align=""> 01 · INGEST </div>**
+<hr/>
+
+**WEBSITE & DATA COLLECTION**
+
+- Live website crawling
+- Local intranet IPs
+- Document uploads
+  - PDF
+  - DOCX
+  - Markdown
+  - Other formats
+- Public REST API
+
+</td>
+<td width="33.33%" valign="top" bgcolor="#F5F3FF">
+
+**<div align=""> 02 · SYNTHESIZE</div>**
+<hr/>
+
+**AI-POWERED ANALYSIS**
+
+- Evidence-grounded AI questionnaires
+- 93 ISO / GDPR controls
+- Legal ground mapping
+- AI reasoning traces
+
+</td>
+<td width="33.33%" valign="top" bgcolor="#ECFDF5">
+
+**<div align=""> 03 · GOVERN </div>**
+<hr/>
+
+**RISK & COMPLIANCE**
+
+- Interactive 5×5 risk matrix
+- Risk mitigation measures
+- Sub-processor catalog
+- Multi-role sign-offs
+- PDF / Excel exports
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+⬇
+
+<table width="60%" cellpadding="12">
+<tr>
+<td align="center" bgcolor="#F1F5F9">
+
+**INTEGRATIONS**
+
+Webhooks · Slack · Jira
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
 
 1. **Ingest**: Point Sentry at a website URL, internal IP, or system architecture document.
 2. **Synthesize**: Sentry's AI engine analyzes evidence, extracts sub-processors, scores risk scenarios, and populates the 93-control workbook.
